@@ -6,20 +6,22 @@ This is the code you can add to a command in the Scripts menu. To see how to do 
 
 Here's the code:
 
-`var urlOutline = opml.getHeaders ().urlPublic;`
-`if (urlOutline === undefined) {`
-	`dialog.alert ("Can't publish your outline because it doesn't have an \"urlPublic\" head-level attribute.");`
-	`}`
-`else { //ping the server`
-	`http.readUrl ("https://micro.blog/ping?url=" + urlOutline); //ping the server`
-	`http.readUrl ("http://micro.blog/ping?url=https://dave.micro.blog/feed.xml") //ask it to read the RSS feed`
+```
+var urlOutline = opml.getHeaders ().urlPublic;
+if (urlOutline === undefined) {
+	dialog.alert ("Can't publish your outline because it doesn't have an \"urlPublic\" head-level attribute.");
+	}
+else { //ping the server
+	http.readUrl ("https://micro.blog/ping?url=" + urlOutline); //ping the server
+	http.readUrl ("http://micro.blog/ping?url=https://dave.micro.blog/feed.xml") //ask it to read the RSS feed
 	
-	`var options = { //try to make the update happen immediately`
-		`type: "POST",`
-		`url: "http://micro.blog/ping", `
-		`data: "url=https://dave.micro.blog/feed.xml"`
-		`};`
-	`http.client (options, true); `
+	var options = { //try to make the update happen immediately
+		type: "POST",
+		url: "http://micro.blog/ping", 
+		data: "url=https://dave.micro.blog/feed.xml"
+		};
+	http.client (options, true); 
 	
-	`speaker.beep ()`
-	`}`
+	speaker.beep ()
+	}
+```
