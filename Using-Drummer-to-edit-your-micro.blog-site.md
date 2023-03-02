@@ -1,4 +1,4 @@
-Manton Reece, the developer of micro.blog, [created a connection](https://www.manton.org/2021/10/18/drummer-and-microblog.html) between Drummer and micro.blog that allows you to use [Drummer](https://drummer.land/) to write for his site, as you would for an Old School blog. 
+Manton Reece, the developer of [micro.blog](https://micro.blog/), [created a connection](https://www.manton.org/2021/10/18/drummer-and-microblog.html) between Drummer and micro.blog that allows you to use [Drummer](https://drummer.land/) to write for his site, as you would for an Old School blog. 
 
 I was able to tune up his code a little bit to make it run better in Drummer, so I thought I should share the code.
 
