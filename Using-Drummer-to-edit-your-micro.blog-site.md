@@ -1,10 +1,8 @@
-Manton Reece, the developer of micro.blog, created a connection between Drummer and micro.blog that allows you to use Drummer to write for his site, as you would for an Old School blog. 
+Manton Reece, the developer of micro.blog, [created a connection](https://www.manton.org/2021/10/18/drummer-and-microblog.html) between Drummer and micro.blog that allows you to use Drummer to write for his site, as you would for an Old School blog. 
 
 I was able to tune up his code a little bit to make it run better in Drummer, so I thought I should share the code.
 
-This is the code you can add to a command in the Scripts menu. To see how to do that, see the Drummer scripting docs. 
-
-Here's the code:
+This is the code you can add to a command in the Scripts menu. To see how to do that, see the [Drummer scripting docs](http://docserver.scripting.com/drummer/scripting.opml#1627490175000). Note that you have to make minor mods to the code to make it work for your site, like replacing the name of my blog, with the name of yours. 
 
 ```
 var urlOutline = opml.getHeaders ().urlPublic;
